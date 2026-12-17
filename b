@@ -1,4 +1,4 @@
 {
-  "LockApp": false,
-  "Link": "https://t.me/SnModS0"
+  "LockApp": True,
+  "Link": "https://t.me/SnMods0/126"
 }
